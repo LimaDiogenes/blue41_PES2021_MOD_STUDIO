@@ -1,10 +1,12 @@
 <p align="center"><img src="assets/icon.png" width="96" alt="blue41 PES2021 Mod Studio icon"></p>
 
-# blue41 PES2021 Mod Studio — v0.4.1 Beta
+# blue41 PES2021 Mod Studio — v0.5.0 Beta
 
 > **Beta:** it works, but bugs can still happen and some pages are still placeholders. Every change the app makes is backed up and can be undone (see "Change log" below). Found a bug or have an idea? Write to [blue41management@gmail.com](mailto:blue41management@gmail.com)
 
 Website: <https://limadiogenes.github.io/blue41_PES2021_MOD_STUDIO/>
+
+**New in 0.5.0:** LifeLegend 2.0 in the same zip, the in-match Game Plan switch, All players, Fix ball ids, and safer career moves and boots edits.
 
 ## Requirements
 - Windows 10 or 11 (64-bit)
@@ -52,8 +54,14 @@ Close the game (or stay outside Become a Legend, in the main menu) before saving
 - **Transfers:** move a player to another club, the way the game does it. Only during the transfer windows
   (July–August, January) unless you tick "do it anyway". History: this window's transfer news.
 - **My player:** every value of your own player as the game keeps it in your career save.
+- **All players:** edit any player of your career save (abilities, skills, playing style, form, injury, contract), with a team filter.
+- **Game Plan tab (Team page):** one switch for the in-match Game Plan (on by default): pause a match to edit it, change the
+  attacking / defensive level and your three presets with the D-pad, advanced instructions with L2 + D-pad.
 - **Move a career (experimental):** continue a Become a Legend or Master League career from another game you have
-  installed (e.g. FL26 → FL27); written as a new save, the original stays.
+  installed (e.g. FL26 → FL27); written as a new save, the original stays. Before moving, it lists the players the new
+  game's database doesn't have (they show as "Players" there).
+- **LifeLegend:** opens LifeLegend (in the `LifeLegend` folder next to this one) on your newest career save. The studio
+  also puts a `LifeLegend` shortcut next to its exe on first start.
 
 ## Cheats (Become a Legend)
 - **No Injuries:** in-match injuries off (ON at every game start; overlay -> NoInjuries_blue41 -> [2] to switch).
@@ -92,6 +100,8 @@ Close the game (or stay outside Become a Legend, in the main menu) before saving
 - The balls your ball server (BallServer, or FL27's own omb) gives each competition: drag and drop, sets, finals /
   winter / hi-vis balls, winter weeks; competitions with the same name and balls shown as one card.
 - Ball page: pictures, rename everywhere, menu picture from an image, texture export / import. Import ball packs.
+- Fix ball ids: when a map line points at a ball number its folder doesn't have (the ball shows here but not in the game),
+  a button under the summary lists those lines and fixes them after you check the list.
 
 ## Move from another game
 - Bring your mods from another installed game (e.g. FL26 → FL27): content roots, Lua modules with their content,
