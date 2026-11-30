@@ -13,6 +13,8 @@ Website: <https://limadiogenes.github.io/blue41_PES2021_MOD_STUDIO/>
 - eFootball PES 2021 with Sider 7 (works with patches that use Sider: built and tested on SP Football Life 2026 and 2027;
   vanilla PES 2021 is not tested yet)
 
+[![Download (free)](assets/buttons/download.png)](https://limadiogenes.github.io/blue41_PES2021_MOD_STUDIO/) [![Support on Patreon](assets/buttons/patreon.png)](https://patreon.com/blue41Studio) [![Buy me a coffee](assets/buttons/coffee.png)](https://buymeacoffee.com/blue41studio)
+
 ## Getting started
 - Unzip the folder anywhere. No installer: settings and backups stay inside this folder.
 - Run `blue41.ModStudio.exe`.
